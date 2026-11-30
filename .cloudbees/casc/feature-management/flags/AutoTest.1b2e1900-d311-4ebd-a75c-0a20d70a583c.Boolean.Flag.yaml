@@ -2,7 +2,7 @@
 apiVersion: featuremanagement.cloudbees.io/v1alpha1
 kind: flag
 
-flag: AutoTest.a02757e0-6222-4a9f-8208-1ef88eca4311.Boolean.Flag
+flag: AutoTest.1b2e1900-d311-4ebd-a75c-0a20d70a583c.Boolean.Flag
 flagType: boolean
 description: AutoTest Description
 labels:
