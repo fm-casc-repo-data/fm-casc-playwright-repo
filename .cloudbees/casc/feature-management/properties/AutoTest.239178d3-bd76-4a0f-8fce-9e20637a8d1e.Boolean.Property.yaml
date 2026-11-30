@@ -1,7 +1,0 @@
----
-apiVersion: featuremanagement.cloudbees.io/v1alpha1
-kind: flag-properties
-
-name: AutoTest.239178d3-bd76-4a0f-8fce-9e20637a8d1e.Boolean.Property
-type: Boolean
-description: just description
