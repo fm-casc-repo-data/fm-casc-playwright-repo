@@ -1,0 +1,15 @@
+---
+apiVersion: featuremanagement.cloudbees.io/v1alpha1
+kind: target-group
+
+name: AutoTest.target-group.e1736ee1-eb6a-49e4-ab2c-d95082e9c53d
+
+description: Target group 1
+
+conditions:
+  allOf:
+    - property:
+        name: AutoTest.41cef489-b1a6-42cf-85b2-1db4d950cbcb.Boolean.Property
+        operator: ne
+        operands:
+            - "false"
