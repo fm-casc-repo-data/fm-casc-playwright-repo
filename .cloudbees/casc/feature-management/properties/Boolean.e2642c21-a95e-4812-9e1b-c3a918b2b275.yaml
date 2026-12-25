@@ -2,6 +2,6 @@
 apiVersion: featuremanagement.cloudbees.io/v1alpha1
 kind: flag-properties
 
-name: Boolean.778ef321-b3b7-4d64-bd57-d70dc1bdce66
+name: Boolean.e2642c21-a95e-4812-9e1b-c3a918b2b275
 type: Boolean
 description: just description
