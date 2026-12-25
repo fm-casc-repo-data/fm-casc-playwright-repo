@@ -1,0 +1,15 @@
+---
+apiVersion: featuremanagement.cloudbees.io/v1alpha1
+kind: target-group
+
+name: Target-group.b3dfaa95-4b9c-41be-a1eb-dae30e74b749
+
+description: Target group 1
+
+conditions:
+  allOf:
+    - property:
+        name: Boolean.e2642c21-a95e-4812-9e1b-c3a918b2b275
+        operator: ne
+        operands:
+            - "false"
